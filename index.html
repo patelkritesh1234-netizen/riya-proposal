@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Riya - A Love Proposal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Decorative background layers -->
+  <div class="bg-layer bg-layer-1"></div>
+  <div class="bg-layer bg-layer-2"></div>
+  <div class="sparkles"></div>
+  <div id="heartField" aria-hidden="true"></div>
+
+  <main class="page-shell">
+    <section class="hero section reveal" id="home">
+      <div class="hero-card glass">
+        <p class="eyebrow">A little love story</p>
+        <h1>Riya, I Have Something Special For You ❤️</h1>
+        <p class="hero-copy">A soft place made for one heartbeat, one smile, and one unforgettable question.</p>
+        <a class="btn btn-primary cta-scroll" href="#message">Click Here</a>
+      </div>
+    </section>
+
+    <section class="section reveal" id="message">
+      <div class="section-heading">
+        <p class="eyebrow">Love Message</p>
+        <h2>From the heart</h2>
+      </div>
+      <div class="glass message-card">
+        <p>
+          From the moment I met you, my life changed. Your smile, your laugh, everything about you makes my world brighter.
+          Riya, you are the most special person in my life.
+        </p>
+      </div>
+    </section>
+
+    <section class="section reveal" id="details">
+      <div class="section-heading">
+        <p class="eyebrow">Special Dates</p>
+        <h2>Moments I will always remember</h2>
+      </div>
+      <div class="detail-grid">
+        <article class="glass detail-card">
+          <p class="detail-label">First Insta Chat</p>
+          <h3>25/01/2025</h3>
+          <p>The first message that started something beautiful.</p>
+        </article>
+        <article class="glass detail-card">
+          <p class="detail-label">Propose Date</p>
+          <h3>08/02/2025</h3>
+          <p>The day this story turned into a forever feeling.</p>
+        </article>
+        <article class="glass detail-card">
+          <p class="detail-label">My Favorite Memory</p>
+          <h3>Every Moment With You</h3>
+          <p>Because every day with you becomes a memory worth keeping.</p>
+        </article>
+        </article>
+      </div>
+    </section>
+
+    <section class="section reveal" id="timeline">
+      <div class="section-heading">
+        <p class="eyebrow">Memory Timeline</p>
+        <h2>Moments I’ll never forget</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item glass">
+          <span class="timeline-dot"></span>
+          <h3>First Chat 💬</h3>
+          <p>The beginning of a story that felt instantly different.</p>
+        </div>
+        <div class="timeline-item glass">
+          <span class="timeline-dot"></span>
+          <h3>First Meet 💕</h3>
+          <p>A moment that made everything feel more real and beautiful.</p>
+        </div>
+        <div class="timeline-item glass">
+          <span class="timeline-dot"></span>
+          <h3>Best Moments 🌸</h3>
+          <p>Small memories, soft laughter, and the feeling of forever.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reveal surprise-section" id="surprise">
+      <div class="glass surprise-card">
+        <p class="eyebrow">A tiny surprise</p>
+        <h2>Ready for a secret?</h2>
+        <button class="btn btn-secondary" id="surpriseBtn">Click for Surprise 🎁</button>
+      </div>
+    </section>
+
+    <section class="section reveal final-section" id="proposal">
+      <div class="glass final-card">
+        <p class="eyebrow">Final Proposal</p>
+        <h2>I Love You Riya ❤️</h2>
+        <p class="final-copy" id="finalCopy">You are my favorite person, my sweetest thought, and my most beautiful dream.</p>
+        <div class="proposal-actions" id="proposalActions">
+          <button class="btn btn-yes" id="yesBtn">YES 💖</button>
+          <button class="btn btn-no" id="noBtn">NO 😢</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Surprise popup -->
+  <div class="modal" id="surpriseModal" aria-hidden="true">
+    <div class="modal-backdrop" data-close-modal></div>
+    <div class="modal-card glass" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <button class="modal-close" type="button" data-close-modal aria-label="Close popup">&times;</button>
+      <p class="eyebrow">A message just for you</p>
+      <h2 id="modalTitle">Riya, Will You Be Mine Forever? ❤️</h2>
+      <p>This moment was made for your smile.</p>
+    </div>
+  </div>
+
+  <!-- Soft background music is generated in JavaScript so there is no extra file to replace. -->
+  <button class="music-toggle" id="musicToggle" type="button" aria-pressed="true">Music On</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
